@@ -1,0 +1,46 @@
+/* 11. Focus pseudo-class on input and textarea (list selector in order) */
+input:focus,
+textarea:focus {
+  border-color: dodgerblue;
+  outline: none;
+}
+
+/* 12. Invalid pseudo-class on input, select, textarea (list selector in order) */
+input:invalid,
+select:invalid,
+textarea:invalid {
+  border: 2px solid red;
+}
+
+/* 13. Valid pseudo-class on input, select, textarea (list selector in order) */
+input:valid,
+select:valid,
+textarea:valid {
+  border: 2px solid green;
+}
+
+/* 14. Hover pseudo-class on button */
+button:hover {
+  background-color: lightseagreen;
+  color: white;
+  cursor: pointer;
+}
+
+/* 15–17. Checked pseudo-class on radio buttons inside .radio-group */
+.radio-group input[type="radio"]:checked {
+  border: 2px solid dodgerblue;   /* border color */
+  background-color: lightblue;    /* background color */
+  box-shadow: 0 0 5px dodgerblue; /* box shadow */
+}
+
+/* 18. Change label text color when radio is selected */
+.radio-group input[type="radio"]:checked + label {
+  color: dodgerblue;
+  font-weight: bold;
+}
+
+/* 19. First-of-type pseudo-class on input */
+input:first-of-type {
+  border-radius: 15px;
+  border: 2px solid gray;
+}
